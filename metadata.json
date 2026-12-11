@@ -1,0 +1,6 @@
+{
+  "name": "ติว A-Level สังคมศึกษา TCAS69",
+  "description": "เว็บแอปพลิเคชันสำหรับติว A-Level สังคมศึกษา TCAS69 (สาระศาสนา ศีลธรรม จริยธรรม และ สาระเศรษฐศาสตร์) โดย ครูเด่นชัย ชายทวีป โรงเรียนหนองขุนศรีวิทยา สังกัด สพม.สุรินทร์",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
